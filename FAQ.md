@@ -30,9 +30,9 @@ In keeping with the "unconference" approach of this event, any registered partic
 
 A hacking session is for two or more registered participants to collaborate on a project to built something.  Hacking sessions are intended to produce some output, whether a prototype app, a publishable draft article or other artifact.  The product that results from a hacking session will be added to the event gallery and presented at the closing session for general discussion and feedback.  Every team collaborating on projects will have opportunities to make a project presentation to a panel of judges and all registered participants for feedback and a chance to win prizes and to become a contender to be elected as King or Queen of the 2016 Second Annual CodeProm and Mayoral Jubilee  
 
-### What the heck is PromCode and How do I hack it?
+### What the heck is CodeProm and How do I hack it?
 
-We know something you don't know, DOO-DAH, DOO-DAH (to the tune of ["Camptown Races"](https://youtu.be/Fpht_8VdUdI).  And you don't ASK how to hack something.  You gotta dodah hack.  
+> We know something you don't know, DOO-DAH, DOO-DAH, We know something you don't know, all the  DOO-DAH DAY! (to the tune of ["Camptown Races"](https://youtu.be/Fpht_8VdUdI).  And you don't ASK how to hack something.  You gotta dodah hack.  
 
 ### What are discussion sessions? 
 
