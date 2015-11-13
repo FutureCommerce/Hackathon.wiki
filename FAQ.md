@@ -22,6 +22,8 @@ The following FAQ is a very rough draft... please suggest updates and pose new/d
 
 > The FutureCommerce Hackathon and Symposium is a creative event for team-based generation of innovative commercial products, services, transactions, experiences, relationships and business models.
 
+### What will happen at the event? 
+
 > Produced by CIVICS.com at the MIT Media Lab and Cambridge Innovation Center, the program will provide participants opportunities for learning, networking, socializing with a series of optional anchor-point sessions designed to encourage advancing by inventing through provocative challenge projects, facilitated "PrototypeJam" exercises and cross-discriplinary teamups aimed at discovering new combinations and integrations of business, law & technology to breakthrough barriers and reinvent a better future. We invite participants to propose topics, speakers and projects. With the partnership of Massachusetts Legal Hackers and the ComputableLaw research team of MIT Media Lab's Human Dynamics group, a strong set of legal resources, talent and innovative new solutions will be made available for participants to leverage as part of addressing key challenges to innovation and entrepreneurship in the new economy. Participants will also have a unique opportunity to learn about and work with blockchain technologies, including but not limited to Bitcoin. Several hackathon teams and symposium speakers will explore examples and opportunities for using blockchains to solve key commercial and legal challenges. The emphasis on law and blockchains are important themes, but participants and teams are encouraged to work on any topics or projects relevant to the future of commerce.
 
 > This is a hybrid online and in-person event, built around a full MIT hackathon, providing resources for team-based projects culminating in a round of competitive judging. The hackathon includes a symposium for participants to engage with experts, top entrepreneurs and thought leaders, and provides a series of skill building, learning and social activities. The event also features opportunities for participation in PrototypeJam style facilitated design sessions working with public and private sector organizations brining challenging problems and collaborating in rapid design and prototyping charrette to develop creative solutions.
@@ -29,6 +31,14 @@ The following FAQ is a very rough draft... please suggest updates and pose new/d
 > Commerce is not only about the exchange of goods and services at mass-scale but also about the interchange of ideas and information. The advent of networks connecting everything, everyone, everywhere all the time has enabled previously impossible opportunities for innovations and invention. Today, with the emergence of powerfully disruptive tools like the Blockchain, Trust Networks and Smart Contracts, the potential of an open Internet can be realized at little cost, in almost no time with a single little hack reflecting a single big idea. This event features an integrated approach to the business, legal and technical dimensions of commerce, providing mentors, tools and other resources to help teams achieve ideas and solutions the work across boundaries.
 
 > MIT Connection Science, CIVICS.com and Massachusetts Legal Hackers are convening a varied set of MIT students, creative business innovators, technical entrepreneurs, legal hackers and other to connect, brainstorm, imagine and present FutureCommerce. Join us for this unique participatory event and help re-invent the future.
+
+### How is this event related to relevant MIT graduate seminars? 
+
+> Activities and projects are open to and connected with related graduate seminars at MIT Media Lab:
+
+* http://stellar.mit.edu/S/course/MAS/fa15/MAS.S63
+
+* http://blockchain.media.mit.edu/syllabus.html
 
 # Proposing Sessions
 
