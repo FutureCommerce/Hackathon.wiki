@@ -14,7 +14,7 @@ This is an online and in-person event.  The online event will happen through htt
 
 ### When is the event happening?
 
-This event is happening from November 20 - 22, 2015.  Please consult the [Program Schedule](program.html) for the most up to date published calendar of sessions and other activities.  
+This event is happening from November 20 - 22, 2015.  Please consult the [Program Schedule](http://futurecommerce.civics.com/program.html) for the most up to date published calendar of sessions and other activities.  
 
 # Proposing Sessions
 
@@ -24,7 +24,7 @@ In keeping with the "unconference" approach of this event, any registered partic
  
 ### What are hacking sessions?
 
-A hacking session is for two or more registered participants to collaborate on a project to built something.  Hacking sessions are intended to produce some output, whether a prototype app, a publishable draft article or other artifact.  The product that results from a hacking session will be added to the event gallery and presented at the closing session for general discussion and feedback.  Every team collaborating on projects will have opportunities to make a project presentation to a panel of judges and all registered participants for feedback and a chance to win prizes and to become a contender to be elected as King or Queen of the 2016 Second Annual CodeProm and Mayoral Jubilee  
+A hacking session is for two or more registered participants to collaborate on a project to built something.  Hacking sessions are intended to produce some output, whether a prototype app, a publishable draft article or other artifact.  The product that results from a hacking session will be added to the event gallery and presented at the closing session for general discussion and feedback.  Every team collaborating on projects will have opportunities to make a project presentation to a panel of judges and all registered participants for feedback. Winners, and others still present at the conclusion of the event, can become a contender for election as King or Queen of the 2016 Second Annual CodeProm and Mayoral Jubilee.   
 
 ### What are discussion sessions? 
 
