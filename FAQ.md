@@ -1,7 +1,5 @@
 **Frequently Asked Questions**
 
-The following FAQ is a very rough draft... please suggest updates and pose new/different questions and/or better answers [here](https://github.com/FutureCommerce/Hackathon/issues/new). 
-
 # What is the [Event Web Address](http://FutureCommerce.CIVICS.com)? 
 
 > The event web address is: http://FutureCommerce.CIVICS.com 
@@ -70,3 +68,11 @@ The following FAQ is a very rough draft... please suggest updates and pose new/d
 
 > Some sessions may be intended to occur over several or every available time slot, such as a project-focused series of hacking sessions conducted by the same team for the purpose of winning a prize and/or solving a problem. Some sessions are intended to be one time events, such as a tutorial or question and answer style discussion session. Participants in some discussion sessions may choose to schedule multiple time slots to continue or advance the conversation.  
 
+# Unasked Questions?
+
+### What if I don't see my question asked here?  
+(AKA "What if I have a problem" or "What if I need help") 
+
+> Pull and [Issue Ticket Here](https://github.com/FutureCommerce/Hackathon/issues/new) to pose new/different questions and/or better answers than those already offered above.  Once the issue is added to our [event GitHub repository issues tracker system](https://github.com/FutureCommerce/Hackathon/issues), one of the organizers (or perhaps one of the very active participants) can more quickly and effectively respond.
+
+> Alternatively, if you are really **that** curious, you could consult the "Unfrequently Asked Questions" (aka "Unasked Question") compendium, lurking in one of our little known Wiki pages...
