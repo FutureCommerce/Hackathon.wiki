@@ -24,9 +24,4 @@ Also, you might enjoy the second annual CodeProm and Mayoral Jamboree even more 
 
 ### What the heck is CodeProm and How do I hack it?
 
-> We know something you don't know, DOO-DAH, DOO-DAH, We know something you don't know, all the  DOO-DAH DAY! (to the tune of ["Camptown Races"](https://youtu.be/Fpht_8VdUdI).  And you don't ASK how to hack something.  You gotta dodah hack.  
-
-![screen shot 2015-11-10 at 10 15 57 am](https://cloud.githubusercontent.com/assets/2357755/11065992/417b5446-8794-11e5-833a-6c70260970c7.png)
-[Listen and sing along](https://youtu.be/Fpht_8VdUdI) to this old chestnut!
-
-Are you still reading?  Then you are probably a lucky winner.  Come to the first annual CodeProm to [receive your treats and prizes](https://youtu.be/FKPj0wioONs)!
+> Are you still reading?  Then you are probably a lucky winner.  Come to the first annual CodeProm to [receive your treats and prizes](https://youtu.be/FKPj0wioONs)!
