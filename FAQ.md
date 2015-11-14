@@ -5,6 +5,7 @@ The following FAQ is a very rough draft... please suggest updates and pose new/d
 # What is the [Event Web Address](http://FutureCommerce.CIVICS.com)? 
 
 > The event web address is: http://FutureCommerce.CIVICS.com 
+
 # Joining and Participating
 
 ### How do I signup for this event? 
