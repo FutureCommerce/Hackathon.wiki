@@ -20,6 +20,8 @@ We are now exploring setup and FutureCommerce customization of:
 
 * Try it yourself here: https://www.cardcastgame.com/about 
 
+Also, you might enjoy the second annual CodeProm and Mayoral Jamboree even more if you experience the **first** annual CodeProm on Saturday night.  
+
 ### What the heck is CodeProm and How do I hack it?
 
 > We know something you don't know, DOO-DAH, DOO-DAH, We know something you don't know, all the  DOO-DAH DAY! (to the tune of ["Camptown Races"](https://youtu.be/Fpht_8VdUdI).  And you don't ASK how to hack something.  You gotta dodah hack.  
