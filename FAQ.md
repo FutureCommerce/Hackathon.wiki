@@ -2,6 +2,9 @@
 
 The following FAQ is a very rough draft... please suggest updates and pose new/different questions and/or better answers [here](https://github.com/FutureCommerce/Hackathon/issues/new). 
 
+# What is the [Event Web Address](http://FutureCommerce.CIVICS.com)? 
+
+> The event web address is: http://FutureCommerce.CIVICS.com 
 # Joining and Participating
 
 ### How do I signup for this event? 
