@@ -1,4 +1,4 @@
-### What is this "URQ" page?
+### What is this "UFQ" page?
 
 UFQ stands for "Unfrequently Asked Questions"... or sometimes completely "Un-Asked Questions".
 
