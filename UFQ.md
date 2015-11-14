@@ -10,6 +10,16 @@ The experience of online participation is being carefully designed so as to be a
 
 Yes, that is almost universally true.  And totally unacceptable.  Online participants is every bit as important as the people who are present in person and we believe everybody loses when people who participate online are ignored, isolated, forgotten and functionally invisible. We intend to structure the sessions formats, topics and projects, collaboration tools, social and learning opportunities and other activities to favor and reward online participants with deeply engaging and rich experiences.  Online participation is being designed to afford frequent and effective opportunities to access and contribute to the event,  more capabilities to form, maintain and extend professional and social connections with other people, and overall to provide to more and better ways to have a fun time.  These benefits of online participation are intended to be equally available to people who join remotely as well as those who join in-person.  
 
+### What social and fun activities will we enjoy at the event?
+
+Glad you asked!  Among other astonishingly social and astoundingly fun activities, our Social Learning Director is cooking up "game night" using a basic, normal card deck... of the digital and networked variety.  Hard at work on the project at the RFP Hackathon even as we write this, our Social Learning Director had the capital idea to use "Cards Against Humanity" as an online fun activity for people to break the ice and get to know one another.  
+
+We are now exploring setup and FutureCommerce customization of:
+
+* http://cardsagainsthumanity.com (using this code https://github.com/ajanata/PretendYoureXyzzy of this game http://pyx-2.pretendyoure.xyz/zy/game.jsp)
+
+* Try it yourself here: https://www.cardcastgame.com/about 
+
 ### What the heck is CodeProm and How do I hack it?
 
 > We know something you don't know, DOO-DAH, DOO-DAH, We know something you don't know, all the  DOO-DAH DAY! (to the tune of ["Camptown Races"](https://youtu.be/Fpht_8VdUdI).  And you don't ASK how to hack something.  You gotta dodah hack.  
