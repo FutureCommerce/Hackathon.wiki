@@ -3,12 +3,12 @@ Welcome to the Hackathon wiki!
 **Basic Event Flow** 
 
 # Friday, November 20th    
-  
+
 1-1:30pm: Welcome (Sandy Pentland)     
-1:30-2pm: Hackathon Overview & Schedule (Dazza Greenwood)     
-2-3pm: Keynote 1 - Blockchain  / Keynote 2 - B/L/T    
-3-4pm: Unconference Intro / Idea Generation / Team Announcements and Formation      
-4-6pm: Session Breakouts & Team Formation     
+1:30-1:45pm: Hackathon and Overview & Schedule    
+2-3pm: Keynote 1 - Blockchain  / Keynote 2 - B/L/T     
+3-4pm: Unconference Crash Course / Idea Generation / Team Formation       
+4-6pm: Session Breakouts & (Team Formation Continued)    
 
 # Friday Night
 
@@ -24,6 +24,7 @@ Saturday, November 21st
 4:30-6:00pm: Optional Tutorials and Workshops   
 
 # Saturday Night:
+
 Space Provided for Team Hacking   
 Options for Games and Social Activities   
 8:00pm: CodeProm   
