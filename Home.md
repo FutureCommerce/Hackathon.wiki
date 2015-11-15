@@ -10,7 +10,7 @@ Welcome to the Hackathon wiki!
 3-4pm: Period 1: (Breakout sessions)   
 4-5pm: Period 2: (Breakout sessions)   
 5-6pm: Period 3: (Breakout sessions)   
-6pm-6:30: Unconference sessions' Report Out and and pitches for hackathon project (something fun)    
+6pm-6:30: Unconference sessions' Report Out and and pitches for hackathon projects 
 
 ## Friday Night
 
@@ -20,19 +20,17 @@ Options for Games and Social Activities
   
 # Saturday, November 21st   
 
-10-10:30am: Saturday Overview & Schedule   
-10:30am-1:30pm: Team Hacking   
-12:00-1:30pm: Optional Tutorials and Workshops   
-1:30-2:30pm: Unconference Roundtable & Idea Generation   
-2:30-6:00pm: Team Hacking & Session Breakouts   
-4:30-6:00pm: Optional Tutorials and Workshops   
+10am - 10:30am: Saturday Overview & Schedule   
+10:30am - 1:30pm: Team Formation and Team Hacking 
+1:30 - 5:30 Hacking
+4:00 - 4:45: Optional Tutorials and Workshops (snack time)
+5:30 - 6:00 QnA, Wrap up of First Hackathon Day and Next Steps.
 
 ## Saturday Night:
 
-
-Space Provided for Team Hacking   
-Options for Games and Social Activities   
-8:00pm: CodeProm   
+* Space Provided for Team Hacking   
+* Options for Games and Social Activities   
+* 8:00pm: CodeProm?  
 
 # Sunday, November 22nd
 
