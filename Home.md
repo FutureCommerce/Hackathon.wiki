@@ -20,11 +20,11 @@ Options for Games and Social Activities
   
 # Saturday, November 21st   
 
-10am - 10:30am: Saturday Overview & Schedule   
-10:30am - 1:30pm: Team Formation and Team Hacking 
-1:30 - 5:30 Hacking
-4:00 - 4:45: Optional Tutorials and Workshops (snack time)
-5:30 - 6:00 QnA, Wrap up of First Hackathon Day and Next Steps.
+10am - 10:30am: Saturday Overview & Schedule      
+10:30am - 1:30pm: Team Formation and Team Hacking    
+1:30 - 5:30 Hacking   
+4:00 - 4:45: Optional Tutorials and Workshops (snack time)   
+5:30 - 6:00 QnA, Wrap up of First Hackathon Day and Next Steps.   
 
 ## Saturday Night:
 
