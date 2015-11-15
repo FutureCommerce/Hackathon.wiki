@@ -2,7 +2,8 @@ Welcome to the Hackathon wiki!
 
 **Basic Event Flow** 
 
-# Friday, November 20th (Mini-Unconference)
+# Friday, November 20th 
+  ## (Mini-Unconference)
 
 1-1:30pm: Welcome (Sandy Pentland)     
 1:30-2:30pm: Keynote 1 - Blockchain  / Keynote 2 - B/L/T      
