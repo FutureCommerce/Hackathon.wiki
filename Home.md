@@ -6,8 +6,9 @@ Welcome to the Hackathon wiki!
 
 1-1:30pm: Welcome (Sandy Pentland)   
 1:30-2pm: Hackathon Overview & Schedule (Dazza Greenwood)   
-2-3pm: Unconference Roundtable & Idea Generation   
-3-6pm: Session Breakouts & Team Formation   
+2-3pm: Keynote 1 - Blockchain  / Keynote 2 - B/L/T
+3-4: Unconference Intro / Idea Generation / Team Announcements and Formation   
+4-6pm: Session Breakouts & Team Formation   
 
 # Friday Night
 
