@@ -10,6 +10,7 @@ Welcome to the Hackathon wiki!
 3-6pm: Session Breakouts & Team Formation   
 
 # Friday Night
+
 Space Provided for Team Hacking   
 Options for Games and Social Activities   
 Saturday, November 21st   
