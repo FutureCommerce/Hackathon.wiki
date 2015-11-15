@@ -13,7 +13,7 @@ Welcome to the Hackathon wiki!
 5-6pm: Period 3: (Breakout sessions)   
 6pm-6:30: Unconference sessions' Report Out and and pitches for hackathon projects 
 
-**Note**: 
+**Note**: Ensure that tutorial needs are crowd sourced from participants beforehand  
 
 ## Friday Night
 
