@@ -10,7 +10,7 @@ Welcome to the Hackathon wiki!
 3-4pm: Period 1: (Breakout sessions)   
 4-5pm: Period 2: (Breakout sessions)   
 5-6pm: Period 3: (Breakout sessions)   
-6pm-6:30: Report outs from sessions and (something fun)    
+6pm-6:30: Unconference sessions' Report Out and and pitches for hackathon project (something fun)    
 
 ## Friday Night
 
