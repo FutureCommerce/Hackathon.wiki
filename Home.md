@@ -15,8 +15,10 @@ Welcome to the Hackathon wiki!
 ## Friday Night
 
 Space Provided for Team Hacking   
-Options for Games and Social Activities   
-Saturday, November 21st   
+Options for Games and Social Activities 
+
+  
+# Saturday, November 21st   
 
 10-10:30am: Saturday Overview & Schedule   
 10:30am-1:30pm: Team Hacking   
@@ -25,7 +27,8 @@ Saturday, November 21st
 2:30-6:00pm: Team Hacking & Session Breakouts   
 4:30-6:00pm: Optional Tutorials and Workshops   
 
-# Saturday Night:
+## Saturday Night:
+
 
 Space Provided for Team Hacking   
 Options for Games and Social Activities   
