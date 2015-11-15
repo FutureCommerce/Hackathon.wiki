@@ -23,8 +23,8 @@ Options for Games and Social Activities
 
 10am - 10:30am: Saturday Overview & Schedule  
 10:30am - 1:00pm: Team Formation and Team Hacking  
-1:00 -6:00 Hacking
-2:00 - 4:45: Optional Tutorials and Workshops  
+1:00 -6:00 Hacking    
+2:00 - 4:45: Optional Tutorials and Workshops   
 6:00pm - 6:15pm:  Wrap up of First Hackathon Day and Next Steps.  
 
 
