@@ -5,11 +5,11 @@ Welcome to the Hackathon wiki!
 # Friday, November 20th 
 ## (Mini-Unconference)
 
-1-1:10pm Welcome and Kickoff   
-1:10-1:30pm: Introductory remarks: Sandy Pentland    
-1:30-2:30pm: (Un)Panel Discussions / Facilitated Ideation
-2:30-3:00pm: (Un)Conference Crash Course / Agenda Setting   
-3-4pm: Period 1: (Breakout sessions)   
+1-1:10pm Welcome and Kickoff    
+1:10-1:30pm: Introductory remarks: Sandy Pentland      
+1:30-2:30pm: (Un)Panel Discussions / Facilitated Ideation   
+2:30-3:00pm: (Un)Conference Crash Course / Agenda Setting    
+3-4pm: Period 1: (Breakout sessions)    
 4-5pm: Period 2: (Breakout sessions)   
 5-6pm: Period 3: (Breakout sessions)   
 6-6:30: Unconference sessions' Report Out and and pitches for hackathon projects 
