@@ -27,8 +27,11 @@ Options for Games and Social Activities
 10:15 - 11:00am: Project Pitches & Team Hacking   
 11:00am - 1:00pm: Team Formation and Team Hacking     
 1:00 -6:00: Team Hacking     
-2:00 - 5:00pm: Optional Tutorials and Workshops    
-6:00pm - 6:15pm:  Wrap up of First Hackathon Day and Next Steps   
+2:00 - 5:00pm: Optional Learning Sessions (Tutorials, Workshops, etc)
+2-3pm: Period 1: (Learning sessions)  
+3-4pm: Period 2: (Learning sessions)
+4-5pm: Period 3: (Learning sessions)
+6:00pm - 6:15pm: Wrap up of First Hackathon Day and Next Steps   
 
 ## Saturday Night:
 
