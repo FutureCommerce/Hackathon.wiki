@@ -39,10 +39,11 @@ Options for Games and Social Activities
 # Sunday, November 22nd
 ## (Hackathon Day 2)
 
-10am-12pm: Team Hacking   
-12-1:30pm: Presentation to Judges   
-1:30-2pm: Results & Awards   
-2pm-2:30pm: Conference wrap up 
+10am-2:00pm: Team Hacking   
+2-3:00pm: Presentation to Judges    
+3-3:30pm: Judges Deliberation   
+3:30-4:00pm: Results & Awards   
 
 # Continuing Options 
+
 Continuing and future options for post-event collaboration via OnlineHackathon.com, upcoming IAP projects and other offerings will be discussed and linked from the event [website at FutureCommerce.CIVICS.com](http://FutureCommerce.CIVICS.com). 
