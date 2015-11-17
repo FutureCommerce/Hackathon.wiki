@@ -1,0 +1,11 @@
+Draft Copy
+
+# FutureCommerce 
+## Hackathon & Unconference    
+
+## November 20-22, 2015  
+**Online and In-Person Open Event**    
+by  
+##MIT Connection Science @ The Media Lab   
+
+Make the future with MIT at the Future Commerce hackathon. With blockchain technologies getting wider adoption and new services and products evolving from this, the opportunities to reach new consumers and empower current ones are substantial. Our hackathon aims to uncover these opportunities and build the future. Whether you have an idea or want to find one, come join us on Friday, November 20 through Sunday, November 22 at the MIT Media Lab. Compete for over cash and prizes including up to 10 hours of legal advice from volunteer lawyers through Massachusetts Legal Hackers. To participate in this event [register today](http://futurecommerce.civics.com) .  
