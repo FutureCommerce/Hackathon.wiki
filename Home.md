@@ -8,13 +8,17 @@ Welcome to the Hackathon wiki!
 1:00pm - 1:10pm Welcome and Kickoff    
 1:10pm - 1:30pm: Introductory remarks: Sandy Pentland      
 1:30pm - 2:15pm: (Un)Panel Discussions / Facilitated Ideation  
+
 * (Un)Panel 1: Contracts for Future Commerce (facilitator: Jim Hazard - Invited)
 * (Un)Panel 2: Consent for Future Commerce (facilitator: Mark Lizar)
 * (Un)Panel 3: Components for Future Commerce (facilitator: Dazza Greenwood)
+
 2:15pm - 3:00pm: (Un)Conference Crash Course / Agenda Setting    
+
 * 3:00pm - 4:00pm: Period 1: (Breakout sessions)      
 * 4:00pm - 5:00pm: Period 2: (Breakout sessions)   
 * 5:00pm - 6:00pm: Period 3: (Breakout sessions)   
+
 6:00pm - 6:30pm: Unconference sessions' Report Out and and pitches for hackathon projects 
 
 **Note**: Ensure that tutorial needs are [crowd sourced from participants](https://github.com/FutureCommerce/Hackathon/issues/28) before evening ends  
@@ -31,9 +35,11 @@ Options for Games and Social Activities
 11:00am - 1:00pm: Team Formation (con't) and Team Hacking     
 1:00pm - 6:00pm: Team Hacking     
 2:00pm - 5:00pm: Optional Learning Sessions (Tutorials, Workshops, etc)
+
 * 2:00pm - 3:00pm: Period 1: (Learning sessions)    
 * 3:00pm - 4:00pm: Period 2: (Learning sessions)  
 * 4:00pm - 5:00pm: Period 3: (Learning sessions)  
+
 6:00pm - 6:15pm: Wrap up of First Hackathon Day and Next Steps   
 
 ## Saturday Night:
