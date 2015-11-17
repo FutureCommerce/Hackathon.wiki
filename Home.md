@@ -11,7 +11,7 @@ Welcome to the Hackathon wiki!
 
 * (Un)Panel 1: Business Contracts for Future Commerce (facilitator: tbd)
 * (Un)Panel 2: Legal Consent for Future Commerce (facilitator: Mark Lizar)
-* (Un)Panel 3: Technical Components for Future Commerce (facilitator: Dazza Greenwood)
+* (Un)Panel 3: Technical Components for Future Commerce (facilitator: tbs)
 
 2:15pm - 3:00pm: (Un)Conference Crash Course / Agenda Setting    
 
