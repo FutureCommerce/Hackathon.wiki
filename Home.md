@@ -3,7 +3,7 @@ Welcome to the Hackathon wiki!
 **Basic Event Flow** 
 
 # Friday, November 20th 
-## (Mini-Unconference)
+## (Unconference Day)
 
 1-1:10pm Welcome and Kickoff    
 1:10-1:30pm: Introductory remarks: Sandy Pentland      
@@ -16,12 +16,12 @@ Welcome to the Hackathon wiki!
 
 **Note**: Ensure that tutorial needs are [crowd sourced from participants](https://github.com/FutureCommerce/Hackathon/issues/28) before evening ends  
 
-## Friday Night
-
+## Friday Night  
 Space Provided for Team Hacking   
 Options for Games and Social Activities 
   
 # Saturday, November 21st   
+## (Hackathon Day 1)
 
 10am - 10:15am:  Saturday Overview & Schedule   
 10:15 - 11:00am: Project Pitches & Team Hacking   
@@ -37,6 +37,7 @@ Options for Games and Social Activities
 * 8:00pm: CodeProm?   
 
 # Sunday, November 22nd
+## (Hackathon Day 2)
 
 10am-12pm: Team Hacking   
 12-1:30pm: Presentation to Judges   
