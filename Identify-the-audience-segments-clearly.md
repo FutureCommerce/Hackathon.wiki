@@ -1,1 +1,0 @@
-and key content and activities to audience segments.
