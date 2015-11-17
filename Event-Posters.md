@@ -1,9 +1,9 @@
 Draft Copy
 
 # FutureCommerce 
-## Hackathon & Unconference    
 
-## November 20-22, 2015  
+**Hackathon & Unconference**  
+**November 20-22, 2015**   
 **Online and In-Person Open Event**    
 by  
 ##MIT Connection Science @ The Media Lab   
