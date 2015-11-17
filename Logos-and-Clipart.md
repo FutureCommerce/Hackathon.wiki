@@ -1,1 +1,0 @@
-https://cloud.githubusercontent.com/assets/2357755/11150483/38e047f6-89f6-11e5-9ba5-b40d9a49ad14.png
