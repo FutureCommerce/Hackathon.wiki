@@ -9,7 +9,7 @@ Welcome to the Hackathon wiki!
 1:10pm - 1:30pm: Introductory remarks: Sandy Pentland      
 1:30pm - 2:15pm: (Un)Panel Discussions / Facilitated Ideation  
 
-* (Un)Panel 1: Contracts for Future Commerce (facilitator: Jim Hazard - Invited)
+* (Un)Panel 1: Contracts for Future Commerce (facilitator: tbd)
 * (Un)Panel 2: Consent for Future Commerce (facilitator: Mark Lizar)
 * (Un)Panel 3: Components for Future Commerce (facilitator: Dazza Greenwood)
 
