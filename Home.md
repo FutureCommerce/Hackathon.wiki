@@ -43,4 +43,4 @@ Options for Games and Social Activities
 2pm-2:30pm: Conference wrap up 
 
 # Continuing Options 
-Continuing and future options for post-event collaboration via OnlineHackathon.com, upcoming IAP projects and other offerings will be discussed and linked from the event website at FutureCommerce.CIVICS.com 
+Continuing and future options for post-event collaboration via OnlineHackathon.com, upcoming IAP projects and other offerings will be discussed and linked from the event [website at FutureCommerce.CIVICS.com](FutureCommerce.CIVICS.com). 
