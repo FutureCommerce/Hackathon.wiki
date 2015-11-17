@@ -5,13 +5,14 @@ Welcome to the Hackathon wiki!
 # Friday, November 20th 
 ## (Mini-Unconference)
 
-1-1:30pm: Welcome (Sandy Pentland)     
-1:30-2:30pm: Keynote 1 - Blockchain  / Keynote 2 - B/L/T      
-2:30-3:00pm: Unconference Crash Course / Agenda Setting   
+1-1:10pm Welcome and Kickoff
+1:10-1:30pm: Introductory remarks: Sandy Pentland    
+1:30-2:30pm: (Un)Panel Discussions / Facilitated Ideation
+2:30-3:00pm: (Un)Conference Crash Course / Agenda Setting   
 3-4pm: Period 1: (Breakout sessions)   
 4-5pm: Period 2: (Breakout sessions)   
 5-6pm: Period 3: (Breakout sessions)   
-6pm-6:30: Unconference sessions' Report Out and and pitches for hackathon projects 
+6-6:30: Unconference sessions' Report Out and and pitches for hackathon projects 
 
 **Note**: Ensure that tutorial needs are [crowd sourced from participants](https://github.com/FutureCommerce/Hackathon/issues/28) before evening ends  
 
@@ -19,7 +20,6 @@ Welcome to the Hackathon wiki!
 
 Space Provided for Team Hacking   
 Options for Games and Social Activities 
-
   
 # Saturday, November 21st   
 
@@ -27,17 +27,19 @@ Options for Games and Social Activities
 10:30am - 1:00pm: Team Formation and Team Hacking  
 1:00 -6:00: Hacking    
 2:00 - 5:00pm: Optional Tutorials and Workshops   
-6:00pm - 6:15pm:  Wrap up of First Hackathon Day and Next Steps.  
-
+6:00pm - 6:15pm:  Wrap up of First Hackathon Day and Next Steps   
 
 ## Saturday Night:
 
-* Space Provided for Team Hacking   
-* Options for Games and Social Activities   
-* 8:00pm: CodeProm?  
+* Space Provided for Team Hacking    
+* Options for Games and Social Activities    
+* 8:00pm: CodeProm?   
 
 # Sunday, November 22nd
 
 10am-12pm: Team Hacking   
 12-1:30pm: Presentation to Judges   
 1:30-2pm: Results & Awards   
+2pm-2:30pm: Conference wrap up 
+
+## Continuing and future options for post-event collaboration via OnlineHackathon.com, upcoming IAP projects and other offerings will be discussed and linked from the event website at FutureCommerce.CIVICS.com 
