@@ -1,12 +1,16 @@
-This page is for people who are registered to participate in the FutureCommerce Hackathon and Unconference happening November 20th - 22nd, 2015. To register and for more information, please check out the event FAQ.
+This page is for people who are registered to participate in the FutureCommerce Hackathon and Unconference happening November 20th - 22nd, 2015. To register and for more information, please check out the [event FAQ](https://github.com/FutureCommerce/Hackathon-Projects/wiki/FAQ).
 
 ## What's Next 
 
-In the late morning on November 20th, we'll email you again with more detailed information about the schedule of sessions as well as how to use the event online participation and engagement tools.  For the most up to date event program guide information, check out:
+At or around noon on November 20th, we'll email you again with more detailed information about the schedule of sessions as well as links for the specific event online participation and engagement tools.  For the most up to date event program guide information, check out:
 
 http://futurecommerce.civics.com/program.html
 
-Most of the specific sessions will be proposed and determined tomorrow after the event starts, in keeping with the Unconference format. The more information on specific Unconference and other sessions emerging over the weekend, check out: 
+Most of the specific sessions will be proposed and determined tomorrow after the event starts, in keeping with the Unconference format. For more information on the plan for how Unconference panels and other sessions will work, check out:
+
+https://github.com/FutureCommerce/Hackathon/wiki/Friday-Unpanel-Discussion-Periods
+
+The more information on specific Unconference and other sessions emerging over the weekend, check out: 
 
 http://onlinehackathon2015.sched.org
 
