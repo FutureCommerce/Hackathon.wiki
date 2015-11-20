@@ -14,6 +14,10 @@ http://onlinehackathon2015.sched.org
 
 In-person and online participants will engage and collaborate primarily through FutureCommerce.CIVICS.com  In-person participation will take place at the MIT Media Lab, 20 Ames Street in the 3rd Floor Atrium.  Specific breakout sessions will be linked through our event site and individual conference rooms will be made available as needed.  
 
+A map and directions for the MIT Media Lab can be found here: 
+
+http://www.media.mit.edu/contact/directions.html
+
 ## Connecting 
 
 Whether you plan to participate in person or online, please confirm you have Google Hangout and Sched.org services activated and configured for use before the start of this event.   
