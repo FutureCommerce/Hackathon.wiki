@@ -23,8 +23,8 @@ Hangouts are on the [Google+ page](https://plus.google.com/u/0/b/101875415072322
 
 | Time   | Atrium  |  Fishbowl (coffee room)  |   
 |---|---|---|
-| 3:00pm - 4:00pm  |  [tbd](Atrium 1) | [tbd](Coffee 1)  |
-| 4:00pm - 5:00pm  |  [tbd](Atrium 2) | [tbd](Coffee 2)  |
+| 3:30pm - 4:30pm  |  [Smart Contracts et al.](Atrium 1) | null  |
+| 4:30pm - 5:30pm  |  [Instant Review of Medical Records](Atrium 2) | [Voter Fraud, Biometric Commerce, et al.](Coffee 2)  |
 
 
 ## Friday Night  
