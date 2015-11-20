@@ -1,8 +1,11 @@
-Welcome to the Hackathon wiki! 
+Welcome to the Future Commerce Hackathon! 
 
+- Schedule: <https://goo.gl/VrKSgB>
+- Twitter: [#fchack](https://twitter.com/search?f=tweets&q=%23fchack&src=typd)
 **Basic Event Flow** 
 
 # Friday, November 20th 
+
 ## (Unconference Day)
 
 1:00pm - 1:10pm Welcome and Kickoff    
