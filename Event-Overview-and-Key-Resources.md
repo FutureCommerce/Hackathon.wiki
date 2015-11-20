@@ -2,7 +2,7 @@ This page is for people who are registered to participate in the FutureCommerce 
 
 ## What's Next 
 
-At or around noon on November 20th, we'll email you again with more detailed information about the schedule of sessions as well as links for the specific event online participation and engagement tools.  For the most up to date event program guide information, check out:
+Shortly before they become relevant, we'll email you again with more detailed information about the schedule of sessions as well as links for the specific event online participation and engagement tools.  For the most up to date event program guide information, check out:
 
 http://futurecommerce.civics.com/program.html
 
