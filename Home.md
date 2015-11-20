@@ -1,11 +1,11 @@
 Welcome to the Future Commerce Hackathon! 
-- [Twitter: #fchack](https://twitter.com/search?f=tweets&q=%23fchack&src=typd)
+- Hashtag: [#fchack](https://twitter.com/search?f=tweets&q=%23fchack&src=typd)
 
 # Schedule  
 
 # Friday, November 20th (Unconference Day)
 
-To view a session live, click through to the session page (in Sessions below). There you will find a Google Hangout link for the session along with notes after the fact.
+To view a session live (Atrium only), click through to the session page (in Sessions below). There you will find a Google Hangout link for the session (along with notes after the fact if there was a record keeper).
 
 - 1:00pm - 1:10pm: Welcome and Kickoff    
 - 1:15pm - 1:55pm: Meet and Greet
