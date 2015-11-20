@@ -23,8 +23,8 @@ Hangouts are on the [Google+ page](https://plus.google.com/u/0/b/101875415072322
 
 | Time   | Atrium  |  Fishbowl (coffee room)  |   
 |---|---|---|
-| 3:00pm - 4:00pm  |  [tbd](Atrium 1.1) | [tbd](Room 2.1)  |
-| 4:00pm - 5:00pm  |  [tbd](Atrium 1.2) | [tbd](Room 2.2)  |
+| 3:00pm - 4:00pm  |  [tbd](Atrium 1) | [tbd](Coffee 1)  |
+| 4:00pm - 5:00pm  |  [tbd](Atrium 2) | [tbd](Coffee 2)  |
 
 
 ## Friday Night  
