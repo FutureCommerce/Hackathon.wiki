@@ -35,17 +35,17 @@ Options for Games and Social Activities
 # Saturday, November 21st   
 ## (Hackathon Day 1)
 
-10:00am - 10:15am:  Saturday Overview & Schedule   
-10:15am - 11:00am: Project Pitches & Team Formation   
-11:00am - 1:00pm: Team Formation (con't) and Team Hacking     
-1:00pm - 6:00pm: Team Hacking     
-2:00pm - 5:00pm: Optional Learning Sessions (Tutorials, Workshops, etc)
+- 10:00am - 10:15am:  Saturday Overview & Schedule   
+- 10:15am - 11:00am: Project Pitches & Team Formation   
+- 11:00am - 1:00pm: Team Formation (con't) and Team Hacking     
+- 1:00pm - 6:00pm: Team Hacking     
+- 2:00pm - 5:00pm: Optional Learning Sessions (Tutorials, Workshops, etc)
 
 * 2:00pm - 3:00pm: Period 1: (Learning sessions)    
 * 3:00pm - 4:00pm: Period 2: (Learning sessions)  
 * 4:00pm - 5:00pm: Period 3: (Learning sessions)  
 
-6:00pm - 6:15pm: Wrap up of First Hackathon Day and Next Steps   
+- 6:00pm - 6:15pm: Wrap up of First Hackathon Day and Next Steps   
 
 ## Saturday Night:
 
@@ -56,10 +56,10 @@ Options for Games and Social Activities
 # Sunday, November 22nd
 ## (Hackathon Day 2)
 
-10:00am - 2:00pm: Team Hacking   
-2:00pm - 3:00pm: Presentation to Judges    
-3:00pm - 3:30pm: Judges Deliberation   
-3:30pm - 4:00pm: Results & Awards   
+- 10:00am - 2:00pm: Team Hacking   
+- 2:00pm - 3:00pm: Presentation to Judges    
+- 3:00pm - 3:30pm: Judges Deliberation   
+- 3:30pm - 4:00pm: Results & Awards   
 
 # Continuing Options 
 
