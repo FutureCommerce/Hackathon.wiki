@@ -8,7 +8,13 @@
 
 ### How do I signup for this event? 
 
-> Register for this event to participate. Registration for free on our handy form, here: http://futurecommerce.civics.com/enroll.html
+> Register for this event to participate. Registration for free on our handy form, here:
+http://futurecommerce.civics.com/enroll.html
+
+### How do I use the participatory connection tools for this event?
+
+> Check out our Connection Check List here: 
+https://github.com/OnlineHackathon/Connection/wiki/Connection-Checklist
 
 ### Where is the event happening?
 
