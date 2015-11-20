@@ -1,6 +1,5 @@
 Welcome to the Future Commerce Hackathon! 
 
-- Schedule: <https://goo.gl/VrKSgB>
 - Topic Ideas: [#FCHack Unconference](https://docs.google.com/spreadsheets/d/1Ir4w6sXAPtNDxtcKRCLzYoN-WwFywS_LC6NeP7o2Sg8/edit?ts=564f6195#gid=0)
 - Twitter: [#fchack](https://twitter.com/search?f=tweets&q=%23fchack&src=typd)
 
@@ -66,3 +65,6 @@ Options for Games and Social Activities
 # Continuing Options 
 
 Continuing and future options for post-event collaboration via OnlineHackathon.com, upcoming IAP projects and other offerings will be discussed and linked from the event [website at FutureCommerce.CIVICS.com](http://FutureCommerce.CIVICS.com). 
+
+
+- This page: <https://goo.gl/VrKSgB>
