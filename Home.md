@@ -29,7 +29,14 @@ Welcome to the Future Commerce Hackathon!
 
 Sessions will be noted on the [Google+ page](https://plus.google.com/u/0/b/101875415072322819501/101875415072322819501/posts)
 
-| Time | Atrium | Room 1 | 
+
+| Time   | Atrium  | Room 1   | Room 2  |   |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+
+
 ## Friday Night  
 
 Space Provided for Team Hacking   
