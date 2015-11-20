@@ -1,40 +1,32 @@
 Welcome to the Future Commerce Hackathon! 
 
 - Schedule: <https://goo.gl/VrKSgB>
+- Topic Ideas: [#FCHack Unconference](https://docs.google.com/spreadsheets/d/1Ir4w6sXAPtNDxtcKRCLzYoN-WwFywS_LC6NeP7o2Sg8/edit?ts=564f6195#gid=0)
 - Twitter: [#fchack](https://twitter.com/search?f=tweets&q=%23fchack&src=typd)
 
 # Schedule  
 
 # Friday, November 20th (Unconference Day)
 
-1:00pm - 1:10pm Welcome and Kickoff    
-1:10pm - 1:30pm: Introductory remarks: Sandy Pentland      
-1:30pm - 2:15pm: (Un)Panel Discussions / Facilitated Ideation  
-
-* (Un)Panel 1: Business Contracts for Future Commerce (facilitator: tbd)
-* (Un)Panel 2: Legal Consent for Future Commerce (facilitator: Mark Lizar)
-* (Un)Panel 3: Technical Components for Future Commerce (facilitator: tbs)
-
-2:15pm - 3:00pm: (Un)Conference Crash Course / Agenda Setting    
-
-* 3:00pm - 4:00pm: Period 1: (Breakout sessions)      
-* 4:00pm - 5:00pm: Period 2: (Breakout sessions)   
-* 5:00pm - 6:00pm: Period 3: (Breakout sessions)   
-
-6:00pm - 6:30pm: Unconference sessions' Report Out and and pitches for hackathon projects 
-
-**Note**: Ensure that tutorial needs are [crowd sourced from participants](https://github.com/FutureCommerce/Hackathon/issues/28) before evening ends  
+- 1:00pm - 1:10pm: Welcome and Kickoff    
+- 1:15pm - 1:55pm: Meet and Greet
+- 2:00pm - 2:30pm: (Un)Conference Crash Course / Agenda Setting    
+- 2:30pm - 2:55pm: (Un)Panel Discussions / Facilitated Ideation  
+- 3:00pm - 4:00pm: Period 1: (Breakout sessions)      
+- 4:00pm - 5:00pm: Period 2: (Breakout sessions)   
+- 5:00pm - 6:00pm: Period 3: (Breakout sessions)   
+- 6:00pm - 6:30pm: Unconference sessions' Report Out and and pitches for hackathon projects 
 
 ## Sessions 
 
-Sessions will be noted on the [Google+ page](https://plus.google.com/u/0/b/101875415072322819501/101875415072322819501/posts)
+Hangouts are on the [Google+ page](https://plus.google.com/u/0/b/101875415072322819501/101875415072322819501/posts)
 
 
 | Time   | Atrium  | Room 1   | Room 2  |   
 |---|---|---|---|
-|   |   |   |   |
-|   |   |   |   |
-|   |   |   |   |
+| 3:00pm - 4:00pm  |  TBD | TBD  | TBD  |
+| 4:00pm - 5:00pm  |  TBD | TBD  | TBD  |
+| 5:00pm - 6:00pm  |  TBD | TBD  | TBD  |
 
 
 ## Friday Night  
