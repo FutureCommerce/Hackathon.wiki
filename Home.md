@@ -1,6 +1,6 @@
 Welcome to the Future Commerce Hackathon! 
 - [Main room live stream](http://futurecommerce.civics.com/live/)
-- [Topic Ideas: #FCHack Unconference](https://docs.google.com/spreadsheets/d/1Ir4w6sXAPtNDxtcKRCLzYoN-WwFywS_LC6NeP7o2Sg8/edit?ts=564f6195#gid=0)
+- [Add a topic idea (for sessions): #FCHack Unconference](https://docs.google.com/spreadsheets/d/1Ir4w6sXAPtNDxtcKRCLzYoN-WwFywS_LC6NeP7o2Sg8/edit?ts=564f6195#gid=0)
 - [Twitter: #fchack](https://twitter.com/search?f=tweets&q=%23fchack&src=typd)
 
 # Schedule  
