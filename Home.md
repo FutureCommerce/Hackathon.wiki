@@ -2,11 +2,10 @@ Welcome to the Future Commerce Hackathon!
 
 - Schedule: <https://goo.gl/VrKSgB>
 - Twitter: [#fchack](https://twitter.com/search?f=tweets&q=%23fchack&src=typd)
-**Basic Event Flow** 
 
-# Friday, November 20th 
+# Schedule  
 
-## (Unconference Day)
+# Friday, November 20th (Unconference Day)
 
 1:00pm - 1:10pm Welcome and Kickoff    
 1:10pm - 1:30pm: Introductory remarks: Sandy Pentland      
@@ -27,6 +26,7 @@ Welcome to the Future Commerce Hackathon!
 **Note**: Ensure that tutorial needs are [crowd sourced from participants](https://github.com/FutureCommerce/Hackathon/issues/28) before evening ends  
 
 ## Friday Night  
+
 Space Provided for Team Hacking   
 Options for Games and Social Activities 
   
