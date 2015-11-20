@@ -23,7 +23,7 @@ Hangouts are on the [Google+ page](https://plus.google.com/u/0/b/101875415072322
 
 | Time   | Atrium  |  Fishbowl (coffee room)  |   
 |---|---|---|
-| 3:30pm - 4:30pm  |  [Smart Contracts et al.](Atrium 1) | null  |
+| 3:30pm - 4:30pm  |  [Smart Contracts et al.](Atrium 1) | none |
 | 4:30pm - 5:30pm  |  [Instant Review of Medical Records](Atrium 2) | [Voter Fraud, Biometric Commerce, et al.](Coffee 2)  |
 
 
