@@ -1,5 +1,5 @@
 Welcome to the Future Commerce Hackathon! 
-
+- [Main room live stream.](http://futurecommerce.civics.com/live/)
 - Topic Ideas: [#FCHack Unconference](https://docs.google.com/spreadsheets/d/1Ir4w6sXAPtNDxtcKRCLzYoN-WwFywS_LC6NeP7o2Sg8/edit?ts=564f6195#gid=0)
 - Twitter: [#fchack](https://twitter.com/search?f=tweets&q=%23fchack&src=typd)
 
@@ -7,7 +7,7 @@ Welcome to the Future Commerce Hackathon!
 
 # Friday, November 20th (Unconference Day)
 
-To add an idea for a session, add a row to the [Topic Idea sheet](https://docs.google.com/spreadsheets/d/1Ir4w6sXAPtNDxtcKRCLzYoN-WwFywS_LC6NeP7o2Sg8/edit?ts=564f6195#gid=0)
+[Primary room live stream.](http://futurecommerce.civics.com/live/). To add an idea for a session, add a row to the [Topic Idea sheet](https://docs.google.com/spreadsheets/d/1Ir4w6sXAPtNDxtcKRCLzYoN-WwFywS_LC6NeP7o2Sg8/edit?ts=564f6195#gid=0)
 before 2:30pm. To view a session live, click through to the session page (in Sessions below). There you will find a Google Hangout. 
 - 1:00pm - 1:10pm: Welcome and Kickoff    
 - 1:15pm - 1:55pm: Meet and Greet
