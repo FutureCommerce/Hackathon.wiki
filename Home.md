@@ -25,6 +25,11 @@ Welcome to the Future Commerce Hackathon!
 
 **Note**: Ensure that tutorial needs are [crowd sourced from participants](https://github.com/FutureCommerce/Hackathon/issues/28) before evening ends  
 
+## Sessions 
+
+Sessions will be noted on the [Google+ page](https://plus.google.com/u/0/b/101875415072322819501/101875415072322819501/posts)
+
+| Time | Atrium | Room 1 | 
 ## Friday Night  
 
 Space Provided for Team Hacking   
