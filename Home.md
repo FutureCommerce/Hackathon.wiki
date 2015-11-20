@@ -7,7 +7,7 @@ Welcome to the Future Commerce Hackathon!
 # Friday, November 20th (Unconference Day)
 
 To add an idea for a session, add a row to the [Topic Idea sheet](https://docs.google.com/spreadsheets/d/1Ir4w6sXAPtNDxtcKRCLzYoN-WwFywS_LC6NeP7o2Sg8/edit?ts=564f6195#gid=0)
-before 2:30pm. To view a session live, click through to the session page (in Sessions below). There you will find a Google Hangout link for the session. 
+before 2:50ish. To view a session live, click through to the session page (in Sessions below). There you will find a Google Hangout link for the session. 
 - 1:00pm - 1:10pm: Welcome and Kickoff    
 - 1:15pm - 1:55pm: Meet and Greet
 - 2:00pm - 2:30pm: (Un)Conference Crash Course / Agenda Setting    
