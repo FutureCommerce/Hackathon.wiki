@@ -26,7 +26,7 @@ Hangouts are on the [Google+ page](https://plus.google.com/u/0/b/101875415072322
 |---|---|---|---|
 | 3:00pm - 4:00pm  |  (Atrium 1.1> | TBD  | TBD  |
 | 4:00pm - 5:00pm  |  (Atrium 1.2) | TBD  | TBD  |
-| 5:00pm - 6:00pm  |  [Atrium 1.3] | TBD  | TBD  |
+| 5:00pm - 6:00pm  |  [[Atrium 1.3]] | TBD  | TBD  |
 
 
 ## Friday Night  
