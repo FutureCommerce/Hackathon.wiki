@@ -1,3 +1,0 @@
-Hangout:
-
-Notes:
