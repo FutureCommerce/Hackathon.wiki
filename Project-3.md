@@ -6,7 +6,7 @@ Google Hangout: [Insert Address here]
 Google Drive: [Insert Address here]
  
 ## People
-Proposer Adrian
+Proposer: Adrian
 
 ## Description
 [Insert details here]
