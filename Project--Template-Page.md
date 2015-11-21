@@ -1,4 +1,4 @@
-# [project name here]
+# Enabling PUID with blockchain
 
 Google Hangout: [Insert Address here]
 
@@ -6,7 +6,7 @@ Google Hangout: [Insert Address here]
 Google Drive: [Insert Address here]
  
 ## People
-[Project proposer]
+Bill Wendel, @RealEstateCafe Project proposer
 
 ## Description
 [Insert details here]
