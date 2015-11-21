@@ -8,6 +8,7 @@
 
 **Interested**
 * Eliana Seoe Jung 
+* Shibani Singh
 
 ## Description
 See project page: https://github.com/FutureCommerce/Hackathon-Projects/wiki/Scribblings-on-Open-Ecosystem-in-Real-Estate
