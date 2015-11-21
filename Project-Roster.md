@@ -19,8 +19,9 @@ See project page: https://github.com/FutureCommerce/Hackathon-Projects/wiki/Scri
 ## Other Resources
 [EG: GitHub Repo, Slides, etc]
 
-
-<br><br>
+<br>
+***
+<br>
 ###Project02
 # Voting With Blockchain
 
@@ -47,7 +48,9 @@ Google Drive: [Insert Address here]
 ## Other Resources
 [EG: GitHub Repo, Slides, etc]
 
-<br><br>
+<br>
+***
+<br>
 ###Project03
 # Digital Agents in Healthcare (HIEofOne)
 Google Hangout: [Insert Address here]
@@ -67,8 +70,9 @@ Proposer: Adrian
 ## Other Resources
 [EG: GitHub Repo, Slides, etc]
 
-
-<br><br>
+<br>
+***
+<br>
 ###Project04
 # SEC/XBRL Hack-Project
 Google Hangout: [Insert Address here]
@@ -88,8 +92,9 @@ David, Dazza
 ## Other Resources
 [EG: GitHub Repo, Slides, etc]
 
-
-<br><br>
+<br>
+***
+<br>
 ###Project05
 #Transparency by Data for Consumer Products
 Hangout: [Insert Address here]
