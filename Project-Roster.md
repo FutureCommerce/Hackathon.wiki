@@ -1,14 +1,20 @@
 ###Project01
 # Enabling PUID W/Blockchain
+
+## People
+* Bill Wendel, Proposer
+* Dazza Greenwood, Mentor 
+
+**Interested to Join or Learn More**
+* Eliana Seoe Jung 
+
+
 Google Hangout: [Insert Address here]
 
 ## Notes
 Google Drive: [Insert Address here]
  
-## People
-* Bill Wendel, Proposer
-* Dazza Greenwood, Mentor 
-* Eliana Seoe Jung 
+
 
 ## Description
 See project page: https://github.com/FutureCommerce/Hackathon-Projects/wiki/Scribblings-on-Open-Ecosystem-in-Real-Estate
