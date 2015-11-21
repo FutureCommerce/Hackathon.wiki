@@ -19,10 +19,10 @@ See project page: https://github.com/FutureCommerce/Hackathon-Projects/wiki/Scri
 [Insert Link Address here]
 
 ## Notes:
-Google Drive: [Insert Address here]
+Google Drive: http://bit.ly/BlockREHackSlides1
 
 ## Other Resources
-[EG: GitHub Repo, Slides, etc]
+Slides:  http://bit.ly/BlockREHackSlides1
 
 <br>
 ***
