@@ -67,6 +67,7 @@ Google Drive: [Insert Address here]
 Proposer: Adrian Gropper
 
 **Interested** 
+* James Hazard
 
 ## Google Hangout: [Insert Address here]
 
@@ -182,7 +183,25 @@ https://www.youtube.com/watch?v=JonQOrOvXb4&feature=youtu.be
 * Dazza Greenwood
 
 **Interested**
+* James Hazard
 
 ## Description
 
 https://github.com/FutureCommerce/Hackathon-Projects/tree/master/ConsentCommerce
+
+<br>
+***
+<br>
+###Project08
+# Universal License Object Model (ULOM) 
+
+## People
+**Team**
+* Bryan Wilson
+* Paul Barham
+* James Hazard
+
+**Interested**
+
+## Description
+http://www.commonaccord.org/index.php?action=source&file=GH/FutureCommerce/ULOM/Bryan/Form/License_Outline_v0.md
