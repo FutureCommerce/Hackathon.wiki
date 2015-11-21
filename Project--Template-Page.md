@@ -4,6 +4,8 @@ Google Hangout: [Insert Address here]
 
 # Notes
 Google Drive: [Insert Address here]
+GitHub Scribbles: #FCHack wiki
+http://bit.ly/REBlockScribbles
  
 ## People
 Bill Wendel, @RealEstateCafe Project proposer
