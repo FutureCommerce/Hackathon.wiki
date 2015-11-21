@@ -1,6 +1,6 @@
 Welcome to the Future Commerce Hackathon! 
 - Hashtag: [#fchack](https://twitter.com/search?f=tweets&q=%23fchack&src=typd)
-
+- Google+ Page (for history of hangout sessions): https://plus.google.com/u/0/b/101875415072322819501/101875415072322819501
 # Schedule  
 
 # Friday, November 20th (Unconference Day)
