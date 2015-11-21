@@ -1,6 +1,21 @@
 Welcome to the Future Commerce Hackathon! 
 - Hashtag: [#fchack](https://twitter.com/search?f=tweets&q=%23fchack&src=typd)
-- Google+ [Page](https://plus.google.com/u/0/b/101875415072322819501/101875415072322819501/posts) (for history of hangout sessions): 
+
+# Update: 
+
+We’ve had terrific ideation over the past two days, but won’t need to follow-thru with official hacking this weekend. Instead, we are populating this site with the ideas that have come from our discussions over the past couple days, with an eye towards turning them into viable ventures over the next several months with additional support from our communities going forward.
+
+
+======
+
+
+
+# ARCHIVED SCHEDULE
+
+
+
++++++++++++++
+
 
 # Schedule  
 
