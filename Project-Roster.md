@@ -74,7 +74,7 @@ Proposer: Adrian Gropper
 Google Drive: [Insert Address here]
  
 ## Description
-[Insert details here]
+https://github.com/FutureCommerce/Hackathon-Projects/wiki/Scribblings---HIEofOne
 
 ## YouTube
 [Insert youtube link here]
