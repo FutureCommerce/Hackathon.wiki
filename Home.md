@@ -1,8 +1,6 @@
 Welcome to the Future Commerce Hackathon! 
 - Hashtag: [#fchack](https://twitter.com/search?f=tweets&q=%23fchack&src=typd)
-- Google+ Page (for history of hangout sessions): 
-
-https://plus.google.com/u/0/b/101875415072322819501/101875415072322819501/about/p/pub
+- Google+ [Page](https://plus.google.com/u/0/b/101875415072322819501/101875415072322819501/posts) (for history of hangout sessions): 
 
 # Schedule  
 
@@ -39,9 +37,9 @@ Options for Games and Social Activities
 ## (Hackathon Day 1)
 
 - 10:00am - 10:15am:  [Saturday Overview & Schedule](http://futurecommerce.civics.com/live/index.html#2015-11-21T10:00)   
-- 10:15am - 11:00am: Project Pitches & Team Formation   
+- 10:15am - 11:00am: [Project Pitches & Team Formation](http://futurecommerce.civics.com/live/index.html#2015-11-21T10:30) 
 - 11:00am - 1:00pm: Team Formation (con't) and Team Hacking     
-- 1:00pm - 6:00pm: Team Hacking     
+- 1:00pm - 6:00pm: Team Hacking on [Projects](https://github.com/FutureCommerce/Hackathon/wiki/Project-Roster)
 - 2:00pm - 5:00pm: Optional Learning Sessions (Tutorials, Workshops, etc)
 
 * 2:00pm - 3:00pm: Period 1: (Learning sessions)    
