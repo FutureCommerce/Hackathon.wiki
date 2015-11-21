@@ -140,3 +140,45 @@ Google Drive: [Insert Address here]
 
 ## Youtube
 [Insert youtube link here]
+
+<br>
+***
+<br>
+###Project06
+# Table Talk Project
+
+## People
+**Team**
+
+* Carolyn
+*
+
+
+**Interested**
+* Jason
+* Dan 
+
+## Description:
+
+A table that changes its topography according to the dynamics of conversation.
+
+Developed for Tangible Interfaces at MIT Media Lab.
+
+
+## YouTube: 
+https://www.youtube.com/watch?v=JonQOrOvXb4&feature=youtu.be
+
+
+
+<br>
+***
+<br>
+###Project07
+# Consent for Commerce 
+
+## People
+**Team**
+* Mark Lizar
+* Dazza Greenwood
+
+**Interested**
