@@ -1,4 +1,4 @@
-#Project Name: Transparency by Data for Consumer Products
+#Transparency by Data for Consumer Products
 
 Hangout: [Insert Address here]
 
