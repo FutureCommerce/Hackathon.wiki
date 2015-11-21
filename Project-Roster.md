@@ -9,19 +9,17 @@
 **Interested**
 * Eliana Seoe Jung 
 
-
-Google Hangout: [Insert Address here]
-
-## Notes
-Google Drive: [Insert Address here]
- 
-
-
 ## Description
 See project page: https://github.com/FutureCommerce/Hackathon-Projects/wiki/Scribblings-on-Open-Ecosystem-in-Real-Estate
 
 ## YouTube
 [Insert youtube link here]
+
+## Google Hangouts:  
+[Insert Link Address here]
+
+## Notes:
+Google Drive: [Insert Address here]
 
 ## Other Resources
 [EG: GitHub Repo, Slides, etc]
@@ -29,6 +27,7 @@ See project page: https://github.com/FutureCommerce/Hackathon-Projects/wiki/Scri
 <br>
 ***
 <br>
+
 ###Project02
 # Voting With Blockchain
 
@@ -37,10 +36,13 @@ See project page: https://github.com/FutureCommerce/Hackathon-Projects/wiki/Scri
 * Pasha, Project Proposer
 * Jonathan Askin, Mentor
 * Carl Yang
-* Kenny 
+* Kenny Cabral
 * Joe Wilson
-* Dazza (backup mentor)
  
+**Interested** 
+* Dazza Greenwood
+
+
 ## Description
 How can blockchain be used to mitigate risk of “voter fraud” and provide more value? (are best use cases outside of US)? 
 
@@ -66,7 +68,10 @@ Google Hangout: [Insert Address here]
 Google Drive: [Insert Address here]
  
 ## People
-Proposer: Adrian
+Proposer: Adrian Gropper
+
+**Interested** 
+Pasha
 
 ## Description
 [Insert details here]
@@ -82,13 +87,21 @@ Proposer: Adrian
 <br>
 ###Project04
 # SEC/XBRL Hack-Project
+
+## People
+**Team**
+* David
+* Dazza
+
+**Interested** 
+
+
 Google Hangout: [Insert Address here]
 
 ## Notes
 Google Drive: [Insert Address here]
  
-## People
-David, Dazza
+
 
 ## Description
 [Insert details here]
@@ -110,7 +123,15 @@ Hangout: [Insert Address here]
 Google Drive: [Insert Address here]
  
 ## People
-Kenny
+**Team**
+* Kenny 
+* David
+
+
+**Interested**
+* Dazza
+
+**Interested** 
 
 ## Description
 [Insert details here]
