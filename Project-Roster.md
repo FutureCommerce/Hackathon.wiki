@@ -2,10 +2,11 @@
 # Enabling PUID W/Blockchain
 
 ## People
+**Team Members**
 * Bill Wendel, Proposer
 * Dazza Greenwood, Mentor 
 
-**Interested to Join or Learn More**
+**Interested**
 * Eliana Seoe Jung 
 
 
