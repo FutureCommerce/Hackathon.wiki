@@ -38,7 +38,7 @@ Options for Games and Social Activities
 # Saturday, November 21st   
 ## (Hackathon Day 1)
 
-- 10:00am - 10:15am:  Saturday Overview & Schedule   
+- 10:00am - 10:15am:  [Saturday Overview & Schedule](http://futurecommerce.civics.com/live/index.html#2015-11-21T10:00)   
 - 10:15am - 11:00am: Project Pitches & Team Formation   
 - 11:00am - 1:00pm: Team Formation (con't) and Team Hacking     
 - 1:00pm - 6:00pm: Team Hacking     
