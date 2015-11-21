@@ -62,17 +62,17 @@ Google Drive: [Insert Address here]
 <br>
 ###Project03
 # Digital Agents in Healthcare (HIEofOne)
-Google Hangout: [Insert Address here]
 
-## Notes
-Google Drive: [Insert Address here]
- 
 ## People
 Proposer: Adrian Gropper
 
 **Interested** 
-Pasha
 
+## Google Hangout: [Insert Address here]
+
+## Notes
+Google Drive: [Insert Address here]
+ 
 ## Description
 [Insert details here]
 
@@ -96,11 +96,10 @@ Pasha
 **Interested** 
 
 
-Google Hangout: [Insert Address here]
+## Google Hangout: [Insert Address here]
 
 ## Notes
 Google Drive: [Insert Address here]
- 
 
 
 ## Description
@@ -117,11 +116,7 @@ Google Drive: [Insert Address here]
 <br>
 ###Project05
 #Transparency by Data for Consumer Products
-Hangout: [Insert Address here]
 
-## Notes
-Google Drive: [Insert Address here]
- 
 ## People
 **Team**
 * Kenny 
@@ -131,7 +126,14 @@ Google Drive: [Insert Address here]
 **Interested**
 * Dazza
 
-**Interested** 
+
+
+Hangout: [Insert Address here]
+
+## Notes
+Google Drive: [Insert Address here]
+ 
+
 
 ## Description
 [Insert details here]
