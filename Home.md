@@ -34,37 +34,12 @@ Space Provided for Team Hacking
 Options for Games and Social Activities 
   
 # Saturday, November 21st   
-## (Hackathon Day 1)
 
-- 10:00am - 10:15am:  [Saturday Overview & Schedule](http://futurecommerce.civics.com/live/index.html#2015-11-21T10:00)   
-- 10:15am - 11:00am: [Project Pitches & Team Formation](http://futurecommerce.civics.com/live/index.html#2015-11-21T10:30) 
-- 11:00am - 1:00pm: Team Formation (con't) and Team Hacking     
-- 1:00pm - 6:00pm: Team Hacking on [Projects](https://github.com/FutureCommerce/Hackathon/wiki/Project-Roster)
-- 2:00pm - 5:00pm: Optional Learning Sessions (Tutorials, Workshops, etc)
-
-* 2:00pm - 3:00pm: Period 1: (Learning sessions)    
-* 3:00pm - 4:00pm: Period 2: (Learning sessions)  
-* 4:00pm - 5:00pm: Period 3: (Learning sessions)  
-
-- 6:00pm - 6:15pm: Wrap up of First Hackathon Day and Next Steps   
-
-## Saturday Night:
-
-* Space Provided for Team Hacking    
-* Options for Games and Social Activities    
-* 8:00pm: CodeProm?   
-
-# Sunday, November 22nd
-## (Hackathon Day 2)
-
-- 10:00am - 2:00pm: Team Hacking   
-- 2:00pm - 3:00pm: Presentation to Judges    
-- 3:00pm - 3:30pm: Judges Deliberation   
-- 3:30pm - 4:00pm: Results & Awards   
+- 10:00am - 10:15am:  Saturday Overview & Schedule
+- 10:15am - 11:00am: Project Reviews, Team Formation and Next Steps.
 
 # Continuing Options 
 
-Continuing and future options for post-event collaboration via OnlineHackathon.com, upcoming IAP projects and other offerings will be discussed and linked from the event [website at FutureCommerce.CIVICS.com](http://FutureCommerce.CIVICS.com). 
-
+Continuing and future options for post-event collaboration via OnlineHackathon.com, upcoming IAP projects and other offerings will be discussed and announced when ready.
 
 - This page: <https://goo.gl/VrKSgB>
